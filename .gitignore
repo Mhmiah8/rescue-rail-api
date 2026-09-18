@@ -1,0 +1,6 @@
+target/
+.idea/
+.vscode/settings.json
+*.iml
+.env
+.DS_Store
