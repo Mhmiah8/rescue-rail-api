@@ -22,5 +22,19 @@ Supermarkets reduce prices on food nearing expiry, but there's no easy way to kn
 ## Endpoints (planned)
 
 - `GET /deals/nearby?lat=&lng=&radiusKm=&maxPrice=` — nearby reduced-price food
+
+## Getting Started
+
+### Prerequisites
+- JDK 21+
+- Maven 3.8+
+
+### Build & Test
+```bash
+# Run unit and integration tests
+mvn clean verify
+
+# Start the application
+mvn spring-boot:run
 - `GET /markdown-events?storeId=&since=` — recent price drops
 - `POST /subscriptions` — create alert watchlist
