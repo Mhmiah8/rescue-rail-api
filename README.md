@@ -1,5 +1,7 @@
 # RescueRail API
 
+[![CI](https://github.com/Mhmiah8/rescue-rail-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Mhmiah8/rescue-rail-api/actions/workflows/ci.yml)
+
 Cloud-native REST API for reduced-price food data. Stores supermarkets, food items, markdown (price drop) events, users, and subscriptions.
 
 ## Real-world use case
@@ -11,7 +13,7 @@ Supermarkets reduce prices on food nearing expiry, but there's no easy way to kn
 - Java 21 + Spring Boot 3
 - PostgreSQL
 - Docker + docker-compose
-- GitHub Actions CI/CD
+- GitHub Actions CI (build and tests on every push and pull request)
 - JUnit 5 + Testcontainers
 - OpenAPI / Swagger
 
@@ -22,6 +24,8 @@ Supermarkets reduce prices on food nearing expiry, but there's no easy way to kn
 ## Endpoints (planned)
 
 - `GET /deals/nearby?lat=&lng=&radiusKm=&maxPrice=` — nearby reduced-price food
+- `GET /markdown-events?storeId=&since=` — recent price drops
+- `POST /subscriptions` — create alert watchlist
 
 ## Getting Started
 
@@ -36,5 +40,4 @@ mvn clean verify
 
 # Start the application
 mvn spring-boot:run
-- `GET /markdown-events?storeId=&since=` — recent price drops
-- `POST /subscriptions` — create alert watchlist
+```
